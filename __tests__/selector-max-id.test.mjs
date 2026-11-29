@@ -33,7 +33,7 @@ describe('flags warnings with selector-max-id lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected "#id-selector" to have no more than 0 ID selectors (selector-max-id)',
+				'Too many ID selectors in "#id-selector", maximum 0 (selector-max-id)',
 			],
 		);
 	});

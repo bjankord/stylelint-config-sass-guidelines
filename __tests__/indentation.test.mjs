@@ -33,7 +33,7 @@ color: #fff;
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected indentation of 2 spaces (@stylistic/indentation)'
+				'Expected indentation of 2 spaces (@stylistic/scss/indentation)'
 			],
 		);
 	});
@@ -42,7 +42,7 @@ color: #fff;
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/indentation',
+				'@stylistic/scss/indentation',
 			],
 		);
 	});

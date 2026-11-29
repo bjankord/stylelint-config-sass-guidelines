@@ -33,7 +33,7 @@ describe('flags warnings with color-named lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Unexpected named color "green" (color-named)',
+				'Disallowed named color "green" (color-named)',
 			],
 		);
 	});

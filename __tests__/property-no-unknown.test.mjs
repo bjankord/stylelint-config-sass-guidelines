@@ -34,8 +34,8 @@ describe('flags warnings with property-no-unknown lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Unexpected unknown property "diplay" (property-no-unknown)',
-        'Unexpected unknown property "heigth" (property-no-unknown)'
+				'Unknown property "diplay" (property-no-unknown)',
+        'Unknown property "heigth" (property-no-unknown)'
 			],
 		);
 	});

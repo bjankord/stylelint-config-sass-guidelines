@@ -33,7 +33,7 @@ describe('flags warnings with number-leading-zero lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected a leading zero (@stylistic/number-leading-zero)',
+				'Expected a leading zero (@stylistic/scss/number-leading-zero)',
 			],
 		);
 	});
@@ -42,7 +42,7 @@ describe('flags warnings with number-leading-zero lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/number-leading-zero',
+				'@stylistic/scss/number-leading-zero',
 			],
 		);
 	});

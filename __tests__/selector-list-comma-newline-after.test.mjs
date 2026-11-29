@@ -38,8 +38,8 @@ a
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected newline after "," (@stylistic/selector-list-comma-newline-after)',
-        'Expected newline after "," (@stylistic/selector-list-comma-newline-after)'
+				'Expected newline after "," (@stylistic/scss/selector-list-comma-newline-after)',
+        'Expected newline after "," (@stylistic/scss/selector-list-comma-newline-after)'
 			],
 		);
 	});
@@ -48,8 +48,8 @@ a
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/selector-list-comma-newline-after',
-				'@stylistic/selector-list-comma-newline-after'
+				'@stylistic/scss/selector-list-comma-newline-after',
+				'@stylistic/scss/selector-list-comma-newline-after'
 			],
 		);
 	});

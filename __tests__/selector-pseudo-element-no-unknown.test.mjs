@@ -34,7 +34,7 @@ describe('flags warnings with selector-pseudo-element-no-unknown lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-        'Unexpected unknown pseudo-element selector "::hover" (selector-pseudo-element-no-unknown)'
+        'Unknown pseudo-element selector "::hover" (selector-pseudo-element-no-unknown)'
 			],
 		);
 	});

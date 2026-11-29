@@ -33,11 +33,11 @@ describe('flags warnings with declaration-block-trailing-semicolon lint', () => 
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected newline after ";" (@stylistic/declaration-block-semicolon-newline-after)',
-        'Expected a trailing semicolon (@stylistic/declaration-block-trailing-semicolon)',
-        'Expected a trailing semicolon (@stylistic/declaration-block-trailing-semicolon)',
-        'Expected a trailing semicolon (@stylistic/declaration-block-trailing-semicolon)',
-        'Expected no more than 1 declaration (declaration-block-single-line-max-declarations)'
+				'Expected newline after ";" (@stylistic/scss/declaration-block-semicolon-newline-after)',
+        'Expected a trailing semicolon (@stylistic/scss/declaration-block-trailing-semicolon)',
+        'Expected a trailing semicolon (@stylistic/scss/declaration-block-trailing-semicolon)',
+        'Expected a trailing semicolon (@stylistic/scss/declaration-block-trailing-semicolon)',
+        'Too many declarations, maximum 1 (@stylistic/scss/declaration-block-single-line-max-declarations)'
 			],
 		);
 	});
@@ -46,11 +46,11 @@ describe('flags warnings with declaration-block-trailing-semicolon lint', () => 
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/declaration-block-semicolon-newline-after',
-        '@stylistic/declaration-block-trailing-semicolon',
-        '@stylistic/declaration-block-trailing-semicolon',
-        '@stylistic/declaration-block-trailing-semicolon',
-        'declaration-block-single-line-max-declarations'
+				'@stylistic/scss/declaration-block-semicolon-newline-after',
+        '@stylistic/scss/declaration-block-trailing-semicolon',
+        '@stylistic/scss/declaration-block-trailing-semicolon',
+        '@stylistic/scss/declaration-block-trailing-semicolon',
+        '@stylistic/scss/declaration-block-single-line-max-declarations'
 			],
 		);
 	});

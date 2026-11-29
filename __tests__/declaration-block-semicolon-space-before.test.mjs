@@ -29,8 +29,8 @@ describe('flags warnings with declaration-block-semicolon-space-before lint', ()
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Unexpected whitespace before ";" (@stylistic/declaration-block-semicolon-space-before)',
-        'Unexpected missing end-of-source newline (@stylistic/no-missing-end-of-source-newline)'
+				'Unexpected whitespace before ";" (@stylistic/scss/declaration-block-semicolon-space-before)',
+        'Unexpected missing end-of-source newline (@stylistic/scss/no-missing-end-of-source-newline)'
 			],
 		);
 	});
@@ -39,8 +39,8 @@ describe('flags warnings with declaration-block-semicolon-space-before lint', ()
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/declaration-block-semicolon-space-before',
-        '@stylistic/no-missing-end-of-source-newline'
+				'@stylistic/scss/declaration-block-semicolon-space-before',
+        '@stylistic/scss/no-missing-end-of-source-newline'
 			],
 		);
 	});

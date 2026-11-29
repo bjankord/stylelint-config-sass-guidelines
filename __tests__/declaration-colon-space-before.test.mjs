@@ -37,9 +37,9 @@ describe('flags warnings with declaration-colon-space-before lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected single space after ":" with a single-line declaration (@stylistic/declaration-colon-space-after)',
-        'Unexpected whitespace before ":" (@stylistic/declaration-colon-space-before)',
-        'Unexpected whitespace before ":" (@stylistic/declaration-colon-space-before)'
+				'Unexpected whitespace before ":" (@stylistic/scss/declaration-colon-space-before)',
+				'Unexpected whitespace before ":" (@stylistic/scss/declaration-colon-space-before)',
+				'Expected single space after ":" with a single-line declaration (@stylistic/scss/declaration-colon-space-after)'
 			],
 		);
 	});
@@ -48,9 +48,9 @@ describe('flags warnings with declaration-colon-space-before lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/declaration-colon-space-after',
-        '@stylistic/declaration-colon-space-before',
-        '@stylistic/declaration-colon-space-before'
+				'@stylistic/scss/declaration-colon-space-before',
+				'@stylistic/scss/declaration-colon-space-before',
+				'@stylistic/scss/declaration-colon-space-after'
 			],
 		);
 	});

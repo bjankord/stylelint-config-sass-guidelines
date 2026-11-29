@@ -29,9 +29,9 @@ describe('flags warnings with declaration-block-semicolon-newline-after lint', (
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected newline after ";" (@stylistic/declaration-block-semicolon-newline-after)',
-        'Unexpected missing end-of-source newline (@stylistic/no-missing-end-of-source-newline)',
-        'Expected no more than 1 declaration (declaration-block-single-line-max-declarations)'
+				'Expected newline after ";" (@stylistic/scss/declaration-block-semicolon-newline-after)',
+        'Unexpected missing end-of-source newline (@stylistic/scss/no-missing-end-of-source-newline)',
+        'Too many declarations, maximum 1 (@stylistic/scss/declaration-block-single-line-max-declarations)'
 			],
 		);
 	});
@@ -40,9 +40,9 @@ describe('flags warnings with declaration-block-semicolon-newline-after lint', (
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/declaration-block-semicolon-newline-after',
-        '@stylistic/no-missing-end-of-source-newline',
-        'declaration-block-single-line-max-declarations'
+				'@stylistic/scss/declaration-block-semicolon-newline-after',
+        '@stylistic/scss/no-missing-end-of-source-newline',
+        '@stylistic/scss/declaration-block-single-line-max-declarations'
 			],
 		);
 	});

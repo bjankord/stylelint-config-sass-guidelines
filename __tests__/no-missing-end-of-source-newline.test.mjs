@@ -29,7 +29,7 @@ describe('flags warnings with no-missing-end-of-source-newline lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Unexpected missing end-of-source newline (@stylistic/no-missing-end-of-source-newline)',
+				'Unexpected missing end-of-source newline (@stylistic/scss/no-missing-end-of-source-newline)',
 			],
 		);
 	});
@@ -38,7 +38,7 @@ describe('flags warnings with no-missing-end-of-source-newline lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/no-missing-end-of-source-newline',
+				'@stylistic/scss/no-missing-end-of-source-newline',
 			],
 		);
 	});

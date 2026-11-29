@@ -32,8 +32,8 @@ describe('flags warnings with function-comma-space-after lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected single space after "," in a single-line function (@stylistic/function-comma-space-after)',
-				'Expected single space after "," in a single-line function (@stylistic/function-comma-space-after)'
+				'Expected single space after "," in a single-line function (@stylistic/scss/function-comma-space-after)',
+				'Expected single space after "," in a single-line function (@stylistic/scss/function-comma-space-after)'
 			],
 		);
 	});
@@ -42,8 +42,8 @@ describe('flags warnings with function-comma-space-after lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/function-comma-space-after',
-				'@stylistic/function-comma-space-after'
+				'@stylistic/scss/function-comma-space-after',
+				'@stylistic/scss/function-comma-space-after'
 			],
 		);
 	});

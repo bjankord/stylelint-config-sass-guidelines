@@ -33,7 +33,7 @@ describe('flags warnings with length-zero-no-unit lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Unexpected unit (length-zero-no-unit)',
+				'Disallowed unit (length-zero-no-unit)',
 			],
 		);
 	});

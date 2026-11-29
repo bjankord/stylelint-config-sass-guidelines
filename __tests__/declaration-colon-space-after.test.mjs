@@ -33,7 +33,7 @@ describe('flags warnings with declaration-colon-space-after lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected single space after ":" with a single-line declaration (@stylistic/declaration-colon-space-after)',
+				'Expected single space after ":" with a single-line declaration (@stylistic/scss/declaration-colon-space-after)',
 			],
 		);
 	});
@@ -42,7 +42,7 @@ describe('flags warnings with declaration-colon-space-after lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/declaration-colon-space-after',
+				'@stylistic/scss/declaration-colon-space-after',
 			],
 		);
 	});

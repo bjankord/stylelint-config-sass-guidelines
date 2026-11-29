@@ -30,17 +30,17 @@
     "index.js"
   ],
   "dependencies": {
-    "@stylistic/stylelint-plugin": "^5.0.1",
+    "@stylistic/stylelint-plugin": "^6.0.1",
     "postcss-scss": "^4.0.9",
-    "stylelint-scss": "^7.0.0"
+    "stylelint-scss": "^7.5.0"
   },
   "peerDependencies": {
     "postcss": "^8.4.21",
-    "stylelint": "^17.1.0"
+    "stylelint": "^18.0.0"
   },
   "devDependencies": {
     "postcss": "^8.4.21",
-    "stylelint": "^17.1.0"
+    "stylelint": "^18.0.0"
   },
   "scripts": {
     "release:major": "npm test && npm version major -m \"Released version %s\" && npm publish && git push --follow-tags",

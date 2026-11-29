@@ -35,7 +35,7 @@ describe('flags warnings with media-feature-name-no-vendor-prefix lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Unexpected vendor-prefix (media-feature-name-no-vendor-prefix)'
+				'Vendor-prefixed media feature name (media-feature-name-no-vendor-prefix)'
 			],
 		);
 	});

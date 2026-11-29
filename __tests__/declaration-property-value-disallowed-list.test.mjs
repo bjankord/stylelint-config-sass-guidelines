@@ -33,7 +33,7 @@ describe('flags warnings with declaration-property-value-disallowed-list border 
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Unexpected value "none" for property "border" (declaration-property-value-disallowed-list)',
+				'Disallowed value "none" for property "border" (declaration-property-value-disallowed-list)',
 			],
 		);
 	});
