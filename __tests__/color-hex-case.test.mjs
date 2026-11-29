@@ -33,7 +33,7 @@ describe('flags warnings with color-hex-case lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected "#FFF" to be "#fff" (@stylistic/color-hex-case)',
+				'Expected "#FFF" to be "#fff" (@stylistic/scss/color-hex-case)',
 			],
 		);
 	});
@@ -42,7 +42,7 @@ describe('flags warnings with color-hex-case lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/color-hex-case',
+				'@stylistic/scss/color-hex-case',
 			],
 		);
 	});

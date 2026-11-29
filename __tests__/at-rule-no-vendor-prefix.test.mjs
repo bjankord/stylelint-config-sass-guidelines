@@ -35,7 +35,7 @@ describe('flags warnings with at-rule-no-vendor-prefix lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Unexpected vendor-prefixed at-rule "@-webkit-keyframes" (at-rule-no-vendor-prefix)',
+				'Vendor-prefixed at-rule "@-webkit-keyframes" (at-rule-no-vendor-prefix)',
 			],
 		);
 	});

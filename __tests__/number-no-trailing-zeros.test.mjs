@@ -33,7 +33,7 @@ describe('flags warnings with number-no-trailing-zeros lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Unexpected trailing zero(s) (@stylistic/number-no-trailing-zeros)',
+				'Unexpected trailing zero(s) (@stylistic/scss/number-no-trailing-zeros)',
 			],
 		);
 	});
@@ -42,7 +42,7 @@ describe('flags warnings with number-no-trailing-zeros lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/number-no-trailing-zeros',
+				'@stylistic/scss/number-no-trailing-zeros',
 			],
 		);
 	});

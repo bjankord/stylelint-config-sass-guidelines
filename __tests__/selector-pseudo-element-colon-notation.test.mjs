@@ -38,7 +38,7 @@ p::hover {
 			result.results[0].warnings.map((w) => w.text),
 			[
 				'Expected double colon pseudo-element notation (selector-pseudo-element-colon-notation)',
-        'Unexpected unknown pseudo-element selector "::hover" (selector-pseudo-element-no-unknown)'
+				'Unknown pseudo-element selector "::hover" (selector-pseudo-element-no-unknown)'
 			],
 		);
 	});
@@ -63,7 +63,7 @@ describe('does not flag warnings with valid selector-pseudo-element-colon-notati
 a:hover {
   color: #f00;
 }
-  
+
 `);
 
 	let result;

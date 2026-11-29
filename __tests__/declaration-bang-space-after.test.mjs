@@ -32,9 +32,9 @@ describe('flags warnings with declaration-bang-space-after lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-        'Unexpected whitespace after "!" (@stylistic/declaration-bang-space-after)',
-        'Unexpected whitespace after "!" (@stylistic/declaration-bang-space-after)',
-        'Expected single space before "!" (@stylistic/declaration-bang-space-before)'
+        'Unexpected whitespace after "!" (@stylistic/scss/declaration-bang-space-after)',
+        'Unexpected whitespace after "!" (@stylistic/scss/declaration-bang-space-after)',
+        'Expected single space before "!" (@stylistic/scss/declaration-bang-space-before)'
 			],
 		);
 	});
@@ -43,9 +43,9 @@ describe('flags warnings with declaration-bang-space-after lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/declaration-bang-space-after',
-				'@stylistic/declaration-bang-space-after',
-				'@stylistic/declaration-bang-space-before',
+				'@stylistic/scss/declaration-bang-space-after',
+				'@stylistic/scss/declaration-bang-space-after',
+				'@stylistic/scss/declaration-bang-space-before',
 			],
 		);
 	});

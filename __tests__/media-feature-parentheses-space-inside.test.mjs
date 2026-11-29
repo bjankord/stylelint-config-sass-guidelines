@@ -35,8 +35,8 @@ describe('flags warnings with media-feature-parentheses-space-inside lint', () =
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Unexpected whitespace after "(" (@stylistic/media-feature-parentheses-space-inside)',
-        'Unexpected whitespace before ")" (@stylistic/media-feature-parentheses-space-inside)'
+				'Unexpected whitespace after "(" (@stylistic/scss/media-feature-parentheses-space-inside)',
+        'Unexpected whitespace before ")" (@stylistic/scss/media-feature-parentheses-space-inside)'
 			],
 		);
 	});
@@ -45,8 +45,8 @@ describe('flags warnings with media-feature-parentheses-space-inside lint', () =
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/media-feature-parentheses-space-inside',
-        '@stylistic/media-feature-parentheses-space-inside'
+				'@stylistic/scss/media-feature-parentheses-space-inside',
+        '@stylistic/scss/media-feature-parentheses-space-inside'
 			],
 		);
 	});

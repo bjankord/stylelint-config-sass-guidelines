@@ -32,8 +32,8 @@ describe('flags warnings with declaration-bang-space-before lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected single space before "!" (@stylistic/declaration-bang-space-before)',
-				'Expected single space before "!" (@stylistic/declaration-bang-space-before)',
+				'Expected single space before "!" (@stylistic/scss/declaration-bang-space-before)',
+				'Expected single space before "!" (@stylistic/scss/declaration-bang-space-before)',
 			],
 		);
 	});
@@ -42,8 +42,8 @@ describe('flags warnings with declaration-bang-space-before lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/declaration-bang-space-before',
-				'@stylistic/declaration-bang-space-before',
+				'@stylistic/scss/declaration-bang-space-before',
+				'@stylistic/scss/declaration-bang-space-before',
 			],
 		);
 	});

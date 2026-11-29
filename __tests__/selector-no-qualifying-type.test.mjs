@@ -45,11 +45,11 @@ a[href='place'] {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected "div#thing" to have no more than 0 ID selectors (selector-max-id)',
-				'Unexpected qualifying type selector "div" in "div#thing" (selector-no-qualifying-type)',
-				'Unexpected qualifying type selector "ul" in "ul.list" (selector-no-qualifying-type)',
-				'Unexpected qualifying type selector "li" in "li.item" (selector-no-qualifying-type)',
-				`Unexpected qualifying type selector "a" in "a[href='place']" (selector-no-qualifying-type)`
+				'Too many ID selectors in "div#thing", maximum 0 (selector-max-id)',
+				'Disallowed qualifying type selector "div" in "div#thing" (selector-no-qualifying-type)',
+				'Disallowed qualifying type selector "ul" in "ul.list" (selector-no-qualifying-type)',
+				'Disallowed qualifying type selector "li" in "li.item" (selector-no-qualifying-type)',
+				`Disallowed qualifying type selector "a" in "a[href='place']" (selector-no-qualifying-type)`,
 			],
 		);
 	});

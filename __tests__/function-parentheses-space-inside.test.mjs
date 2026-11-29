@@ -32,9 +32,9 @@ describe('flags warnings with function-parentheses-space-inside lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-			   'Unexpected whitespace after "(" in a single-line function (@stylistic/function-parentheses-space-inside)',
-			   'Unexpected whitespace before ")" in a single-line function (@stylistic/function-parentheses-space-inside)',
-			   'Unexpected whitespace before ")" in a single-line function (@stylistic/function-parentheses-space-inside)'
+			   'Unexpected whitespace after "(" in a single-line function (@stylistic/scss/function-parentheses-space-inside)',
+			   'Unexpected whitespace before ")" in a single-line function (@stylistic/scss/function-parentheses-space-inside)',
+			   'Unexpected whitespace before ")" in a single-line function (@stylistic/scss/function-parentheses-space-inside)'
 			],
 		);
 	});
@@ -43,9 +43,9 @@ describe('flags warnings with function-parentheses-space-inside lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/function-parentheses-space-inside',
-        '@stylistic/function-parentheses-space-inside',
-        '@stylistic/function-parentheses-space-inside'
+				'@stylistic/scss/function-parentheses-space-inside',
+        '@stylistic/scss/function-parentheses-space-inside',
+        '@stylistic/scss/function-parentheses-space-inside'
 			],
 		);
 	});

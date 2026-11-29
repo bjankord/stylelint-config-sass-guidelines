@@ -32,8 +32,8 @@ describe('flags warnings with declaration-block-single-line-max-declarations lin
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-        'Expected newline after ";" (@stylistic/declaration-block-semicolon-newline-after)',
-        'Expected no more than 1 declaration (declaration-block-single-line-max-declarations)'
+        'Expected newline after ";" (@stylistic/scss/declaration-block-semicolon-newline-after)',
+        'Too many declarations, maximum 1 (@stylistic/scss/declaration-block-single-line-max-declarations)'
 			],
 		);
 	});
@@ -42,8 +42,8 @@ describe('flags warnings with declaration-block-single-line-max-declarations lin
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-        '@stylistic/declaration-block-semicolon-newline-after',
-        'declaration-block-single-line-max-declarations'
+        '@stylistic/scss/declaration-block-semicolon-newline-after',
+        '@stylistic/scss/declaration-block-single-line-max-declarations'
 			],
 		);
 	});

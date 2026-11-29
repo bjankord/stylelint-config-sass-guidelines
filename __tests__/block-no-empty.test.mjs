@@ -32,7 +32,7 @@ describe('flags warnings with block-no-empty lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Unexpected empty block (block-no-empty)',
+				'Empty block (block-no-empty)',
 			],
 		);
 	});

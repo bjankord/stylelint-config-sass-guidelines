@@ -34,8 +34,8 @@ describe('flags warnings with block-opening-brace-space-before lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected single space before "{" (@stylistic/block-opening-brace-space-before)',
-				'Expected single space before "{" (@stylistic/block-opening-brace-space-before)',
+				'Expected single space before "{" (@stylistic/scss/block-opening-brace-space-before)',
+				'Expected single space before "{" (@stylistic/scss/block-opening-brace-space-before)',
 			],
 		);
 	});
@@ -44,8 +44,8 @@ describe('flags warnings with block-opening-brace-space-before lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/block-opening-brace-space-before',
-				'@stylistic/block-opening-brace-space-before',
+				'@stylistic/scss/block-opening-brace-space-before',
+				'@stylistic/scss/block-opening-brace-space-before',
 			],
 		);
 	});

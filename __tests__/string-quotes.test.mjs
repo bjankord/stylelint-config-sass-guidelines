@@ -33,8 +33,8 @@ describe('flags warnings with string-quotes lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Expected single quotes (@stylistic/string-quotes)',
-				'Expected single quotes (@stylistic/string-quotes)'
+				'Expected single quotes (@stylistic/scss/string-quotes)',
+				'Expected single quotes (@stylistic/scss/string-quotes)'
 			],
 		);
 	});
@@ -43,8 +43,8 @@ describe('flags warnings with string-quotes lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.rule),
 			[
-				'@stylistic/string-quotes',
-				'@stylistic/string-quotes'
+				'@stylistic/scss/string-quotes',
+				'@stylistic/scss/string-quotes'
 			],
 		);
 	});
@@ -52,8 +52,8 @@ describe('flags warnings with string-quotes lint', () => {
 
 describe('does not flag warnings with valid string-quotes', () => {
 	const validScss = (
-`.test-selector { 
-  content: 'test'; 
+`.test-selector {
+  content: 'test';
 }
 
 

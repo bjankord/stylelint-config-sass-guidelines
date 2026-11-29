@@ -33,7 +33,7 @@ describe('flags warnings with color-no-invalid-hex lint', () => {
 		assert.deepEqual(
 			result.results[0].warnings.map((w) => w.text),
 			[
-				'Unexpected invalid hex color "#ab" (color-no-invalid-hex)',
+				'Invalid hex color "#ab" (color-no-invalid-hex)',
 			],
 		);
 	});

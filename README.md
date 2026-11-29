@@ -87,10 +87,6 @@ This is a list of the lints turned on in this configuration, and what they do.
 * [`color-named`](https://stylelint.io/user-guide/rules/color-named/): Colors must never be named.
 * [`color-no-invalid-hex`](https://stylelint.io/user-guide/rules/color-no-invalid-hex/): Hex values must be valid.
 
-#### Declaration Block
-
-* [`declaration-block-single-line-max-declarations`](https://stylelint.io/user-guide/rules/declaration-block-single-line-max-declarations/): There should never be more than `1` declaration per line.
-
 #### Declaration Property
 
 * [`declaration-property-value-disallowed-list`](https://stylelint.io/user-guide/rules/declaration-property-value-disallowed-list/): Specify a list of disallowed property and value pairs within declarations.
@@ -148,25 +144,25 @@ This is a list of the lints turned on in this configuration, and what they do.
 * [`selector-pseudo-element-no-unknown`](https://stylelint.io/user-guide/rules/selector-pseudo-element-no-unknown/): Disallow unknown pseudo-element selectors.
 
 #### Stylistic
-* [`@stylistic/block-opening-brace-space-before`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/block-opening-brace-space-before/README.md): There must always be a single space before the opening brace.
-* [`@stylistic/color-hex-case`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/color-hex-case/README.md): Hex colors must be written in lowercase.
-* [`@stylistic/declaration-bang-space-after`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/declaration-bang-space-after/README.md): There must never be whitespace after the bang.
-* [`@stylistic/declaration-bang-space-before`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/declaration-bang-space-before/README.md): There must always be a single space before the bang.
-* [`@stylistic/declaration-block-semicolon-newline-after`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/declaration-block-semicolon-newline-after/README.md): There must always be a newline after the semicolon.
-* [`@stylistic/declaration-block-semicolon-space-before`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/declaration-block-semicolon-space-before/README.md): There must never be whitespace before the semicolons.
-* [`@stylistic/declaration-block-trailing-semicolon`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/declaration-block-trailing-semicolon/README.md): There must always be a trailing semicolon.
-* [`@stylistic/declaration-colon-space-after`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/declaration-colon-space-after/README.md): There must always be a single space after the colon if the declaration's value is single-line.
-* [`@stylistic/declaration-colon-space-before`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/declaration-colon-space-before/README.md): There must never be whitespace before the colon.
-* [`@stylistic/function-comma-space-after`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/function-comma-space-after/README.md): There must always be a single space after the commas in single-line functions.
-* [`@stylistic/function-parentheses-space-inside`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/function-parentheses-space-inside/README.md): There must never be whitespace on the inside of the parentheses of functions.
-* [`@stylistic/indentation`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/indentation/README.md): Indentation should always be 2 spaces.
-
-* [`@stylistic/media-feature-parentheses-space-inside`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/media-feature-parentheses-space-inside/README.md): There must never be whitespace on the inside of the parentheses of media features.
-* [`@stylistic/no-missing-end-of-source-newline`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/no-missing-end-of-source-newline/README.md): Disallow missing end-of-file newlines in non-empty files.
-* [`@stylistic/number-leading-zero`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/number-leading-zero/README.md): There must always be a leading zero.
-* [`@stylistic/number-no-trailing-zeros`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/number-no-trailing-zeros/README.md): Disallow trailing zeros in numbers.
-* [`@stylistic/selector-list-comma-newline-after`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/selector-list-comma-newline-after/README.md): There must always be a newline after the commas of selector lists.
-* [`@stylistic/string-quotes`](https://github.com/stylelint-stylistic/stylelint-stylistic/blob/main/lib/rules/string-quotes/README.md): Strings must always be wrapped with single quotes.
+* [`@stylistic/scss/block-opening-brace-space-before`](https://stylelint-stylistic.github.io/rules/block-opening-brace-space-before): There must always be a single space before the opening brace.
+* [`@stylistic/scss/color-hex-case`](https://stylelint-stylistic.github.io/rules/color-hex-case): Hex colors must be written in lowercase.
+* [`@stylistic/scss/declaration-bang-space-after`](https://stylelint-stylistic.github.io/rules/declaration-bang-space-after): There must never be whitespace after the bang.
+* [`@stylistic/scss/declaration-bang-space-before`](https://stylelint-stylistic.github.io/rules/declaration-bang-space-before): There must always be a single space before the bang.
+* [`@stylistic/scss/declaration-block-semicolon-newline-after`](https://stylelint-stylistic.github.io/rules/declaration-block-semicolon-newline-after): There must always be a newline after the semicolon.
+* [`@stylistic/scss/declaration-block-semicolon-space-before`](https://stylelint-stylistic.github.io/rules/declaration-block-semicolon-space-before): There must never be whitespace before the semicolons.
+* [`@stylistic/scss/declaration-block-single-line-max-declarations`](https://stylelint-stylistic.github.io/rules/declaration-block-single-line-max-declarations): There should never be more than `1` declaration per line.
+* [`@stylistic/scss/declaration-block-trailing-semicolon`](https://stylelint-stylistic.github.io/rules/declaration-block-trailing-semicolon): There must always be a trailing semicolon.
+* [`@stylistic/scss/declaration-colon-space-after`](https://stylelint-stylistic.github.io/rules/declaration-colon-space-after): There must always be a single space after the colon if the declaration's value is single-line.
+* [`@stylistic/scss/declaration-colon-space-before`](https://stylelint-stylistic.github.io/rules/declaration-colon-space-before): There must never be whitespace before the colon.
+* [`@stylistic/scss/function-comma-space-after`](https://stylelint-stylistic.github.io/rules/function-comma-space-after): There must always be a single space after the commas in single-line functions.
+* [`@stylistic/scss/function-parentheses-space-inside`](https://stylelint-stylistic.github.io/rules/function-parentheses-space-inside): There must never be whitespace on the inside of the parentheses of functions.
+* [`@stylistic/scss/indentation`](https://stylelint-stylistic.github.io/rules/indentation): Indentation should always be 2 spaces.
+* [`@stylistic/scss/media-feature-parentheses-space-inside`](https://stylelint-stylistic.github.io/rules/media-feature-parentheses-space-inside): There must never be whitespace on the inside of the parentheses of media features.
+* [`@stylistic/scss/no-missing-end-of-source-newline`](https://stylelint-stylistic.github.io/rules/no-missing-end-of-source-newline): Disallow missing end-of-file newlines in non-empty files.
+* [`@stylistic/scss/number-leading-zero`](https://stylelint-stylistic.github.io/rules/number-leading-zero): There must always be a leading zero.
+* [`@stylistic/scss/number-no-trailing-zeros`](https://stylelint-stylistic.github.io/rules/number-no-trailing-zeros): Disallow trailing zeros in numbers.
+* [`@stylistic/scss/selector-list-comma-newline-after`](https://stylelint-stylistic.github.io/rules/selector-list-comma-newline-after): There must always be a newline after the commas of selector lists.
+* [`@stylistic/scss/string-quotes`](https://stylelint-stylistic.github.io/rules/string-quotes): Strings must always be wrapped with single quotes.
 
 #### Value
 
